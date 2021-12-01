@@ -16,11 +16,11 @@
 * User shall be able to select property type(House,Apartment, office, practice, load, restaurant. 
 * User shall be able to select 3 days maximum with a specific hour for each selected day.
 * User shall be able to agree on terms of use. 
-***
 
 ### Admin Requirements:
 
 * Admin shall be able to enter testimonials 
+***
 
 
 
